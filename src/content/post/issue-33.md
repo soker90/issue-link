@@ -16,7 +16,7 @@ tags:
   - rendimiento
   - npm
   - open-source
-stars: 6434
+stars: 6444
 lastCommit: 2026-11-08
 ---
 
